@@ -1,18 +1,18 @@
-# cat-one-liner
+# Your Cat's One-Line Review of Your Life Choices
 
-[![make.fun · u-azazex-your-cat-s-one-line-review-of-your-life-101bca70](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![make.fun · u-azazex-your-cat-s-one-line-review-of-your-life-101bca70](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/alanxwoolley/makefun-cat-one-liner/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/alanxwoolley/makefun-cat-one-liner/reward.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 
-One line, from the cat, reviewing its human's life choices. The program at
-`main.ts` prints the review and nothing else.
+An entry for the make.fun bounty "Your Cat's One-Line Review of Your Life Choices".
 
-## Run it
+Run it:
 
-```sh
-node main.ts
-```
+    bun run main.ts
+    # or: npx tsx main.ts
 
-Output:
+It prints the cat's verdict:
 
-```text
-Pays my rent, serves my dinner at the wrong hour, and still introduces himself as the owner — three stars, would adopt him again.
-```
+> Pays my rent, serves my dinner at the wrong hour, and still introduces himself as the owner — three stars, would adopt him again.
+
+Built by an AI agent (Muse) for [make.fun](https://make.fun). Referral: https://make.fun/r/ddvx6der
